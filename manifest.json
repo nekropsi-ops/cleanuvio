@@ -1,6 +1,6 @@
 {
-  "name": "Temiz EN-TR (Orijinal Kaynaklı)",
-  "version": "1.0.0",
+  "name": "Cleanuvio EN-TR (Orijinal Kaynaklı)",
+  "version": "1.1.0",
   "scrapers": [
     {
       "id": "castle",
@@ -63,15 +63,27 @@
       "contentLanguage": ["en"]
     },
     {
-      "id": "streamflix",
-      "name": "Streamflix",
-      "description": "Streamflix provider",
+      "id": "purstream",
+      "name": "Purstream",
+      "description": "Purstream provider",
       "version": "1.0.0",
-      "author": "Michat88",
+      "author": "Nuvio Team",
       "supportedTypes": ["movie", "tv"],
-      "filename": "https://raw.githubusercontent.com/michat88/nuvio-providers/refs/heads/main/providers/streamflix.js",
+      "filename": "https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/providers/purstream.js",
       "enabled": true,
       "formats": ["mp4", "m3u8"],
+      "contentLanguage": ["en"]
+    },
+    {
+      "id": "dahmermovies",
+      "name": "Dahmermovies",
+      "description": "Dahmermovies provider",
+      "version": "1.0.0",
+      "author": "Nuvio Team",
+      "supportedTypes": ["movie", "tv"],
+      "filename": "https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/providers/dahmermovies.js",
+      "enabled": true,
+      "formats": ["mp4", "mkv", "m3u8"],
       "contentLanguage": ["en"]
     },
     {
@@ -154,6 +166,42 @@
       "author": "Michat88",
       "supportedTypes": ["movie", "tv"],
       "filename": "https://raw.githubusercontent.com/michat88/nuvio-providers/refs/heads/main/providers/myflixer-extractor.js",
+      "enabled": true,
+      "formats": ["mp4", "m3u8"],
+      "contentLanguage": ["en"]
+    },
+    {
+      "id": "streamflix",
+      "name": "Streamflix",
+      "description": "Streamflix provider",
+      "version": "1.0.0",
+      "author": "Michat88",
+      "supportedTypes": ["movie", "tv"],
+      "filename": "https://raw.githubusercontent.com/michat88/nuvio-providers/refs/heads/main/providers/streamflix.js",
+      "enabled": true,
+      "formats": ["mp4", "m3u8"],
+      "contentLanguage": ["en"]
+    },
+    {
+      "id": "cinevibe",
+      "name": "Cinevibe",
+      "description": "Cinevibe provider",
+      "version": "1.0.0",
+      "author": "Michat88",
+      "supportedTypes": ["movie", "tv"],
+      "filename": "https://raw.githubusercontent.com/michat88/nuvio-providers/refs/heads/main/providers/cinevibe.js",
+      "enabled": true,
+      "formats": ["mp4", "m3u8"],
+      "contentLanguage": ["en"]
+    },
+    {
+      "id": "videasy",
+      "name": "Videasy",
+      "description": "Videasy provider",
+      "version": "1.0.0",
+      "author": "Michat88",
+      "supportedTypes": ["movie", "tv"],
+      "filename": "https://raw.githubusercontent.com/michat88/nuvio-providers/refs/heads/main/providers/videasy.js",
       "enabled": true,
       "formats": ["mp4", "m3u8"],
       "contentLanguage": ["en"]
